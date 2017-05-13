@@ -1,6 +1,6 @@
 These are things which might be cool, but are still in the fuzzy idea stage.
 
-## support for paths and file variables
+### support for paths and file variables
 
 String variables whose values are files and paths are common in justfiles.
 
