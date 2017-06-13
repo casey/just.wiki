@@ -17,3 +17,7 @@ It might be nice to provide better support for this. Some ideas:
 ### a shared repository of recipes
 
 An online repository where users can submit just commands, which can then be given names in a registry. Lots of security and other considerations here, but it would allow people to keep generic recipes out of their justfiles.
+
+### Rename `just` and `justfile` to something obvious
+
+If people see a file called `Justfile` they might just ignore it. If it were called `Commands` or something like that, its purpose would probably be much more obvious to someone not familiar with the tool
