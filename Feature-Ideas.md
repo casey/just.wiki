@@ -13,3 +13,7 @@ It might be nice to provide better support for this. Some ideas:
 - A `.` variable which is the directory that contains the justfile
 - A `justfile` variable which is the path to the justfile
 - Perhaps also a `file(string)` function which throws an error if there is a path component
+
+### a shared repository of recipes
+
+An online repository where users can submit just commands, which can then be given names in a registry. Lots of security and other considerations here, but it would allow people to keep generic recipes out of their justfiles.
